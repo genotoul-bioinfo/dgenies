@@ -1818,7 +1818,7 @@ class JobManager:
         :return: True if job is a plot job
         :rtype: bool
         """
-        return not self.is_plot() is None and not self.is_batch()
+        return not self.is_plot() and not self.is_batch()
 
     def is_ava(self):
         """
